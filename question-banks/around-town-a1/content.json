@@ -1,24 +1,60 @@
 {
   "id": "around-town-a1",
+  "title": "Around Town",
+  "unit": "01",
   "level": "A1",
-  "vocabulary": [
-    {"word": "library", "definition": "A place where you can read or borrow books."},
-    {"word": "park", "definition": "A green place where people can walk or play."},
-    {"word": "café", "definition": "A place to get coffee or a snack."},
-    {"word": "bus stop", "definition": "A place where you wait for a bus."},
-    {"word": "shop", "definition": "A place where you buy things."},
-    {"word": "school", "definition": "A place where students go to learn."}
-  ],
-  "builders": [
-    {"hint": "One place for books.", "tokens": ["There", "is", "a library", "next to", "the park."], "order": [2, 3, 0, 4, 1]},
-    {"hint": "Two places to buy things.", "tokens": ["There", "are", "two shops", "near", "the school."], "order": [4, 1, 3, 0, 2]},
-    {"hint": "Ask about one place.", "tokens": ["Is", "there", "a café", "near", "the bus stop?"], "order": [3, 1, 4, 0, 2]}
-  ],
-  "quiz": [
-    {"prompt": "___ a park in my town.", "options": ["There are", "There is", "Are there"], "answer": 1, "why": "A park means one place. Use There is."},
-    {"prompt": "___ two shops near the school.", "options": ["There is", "Is there", "There are"], "answer": 2, "why": "Two shops is plural. Use There are."},
-    {"prompt": "___ a café near the library?", "options": ["Is there", "There is", "Are there"], "answer": 0, "why": "To ask about one place, start with Is there."},
-    {"prompt": "Are there two bus stops? Yes, ___.", "options": ["there is", "there are", "are there"], "answer": 1, "why": "Use Yes, there are to answer a question about two bus stops."},
-    {"prompt": "___ any shops near my house.", "options": ["There isn't", "There is", "There aren't"], "answer": 2, "why": "Use There aren't with plural nouns in a negative sentence."}
-  ]
+  "art": "town",
+  "summary": "Talk about your neighbourhood with **there is** and **there are**.",
+  "learn": {
+    "title": "What’s in your town?",
+    "instructions": "Use there is for one thing. Use there are for two or more things.",
+    "examples": [
+      {"label": "One place", "lines": ["There is a library.", "Is there a café? Yes, there is."]},
+      {"label": "More than one", "lines": ["There are two shops.", "There aren’t any bus stops."]}
+    ],
+    "action": "Practice the words"
+  },
+  "match": {
+    "title": "Match the places",
+    "instructions": "Choose the word for each definition.",
+    "placeholder": "Choose a word",
+    "success": "All six matches are correct.",
+    "retry": "Read this definition again and try another word.",
+    "items": [
+      {"prompt": "A place where you can read or borrow books.", "answer": "library"},
+      {"prompt": "A green place where people can walk or play.", "answer": "park"},
+      {"prompt": "A place to get coffee or a snack.", "answer": "café"},
+      {"prompt": "A place where you wait for a bus.", "answer": "bus stop"},
+      {"prompt": "A place where you buy things.", "answer": "shop"},
+      {"prompt": "A place where students go to learn.", "answer": "school"}
+    ]
+  },
+  "build": {
+    "retry": "Try again. For a statement, start with There. For a question, start with Is.",
+    "items": [
+      {"hint": "One place for books.", "tokens": ["There", "is", "a library", "next to", "the park."], "order": [2, 3, 0, 4, 1]},
+      {"hint": "Two places to buy things.", "tokens": ["There", "are", "two shops", "near", "the school."], "order": [4, 1, 3, 0, 2]},
+      {"hint": "Ask about one place.", "tokens": ["Is", "there", "a café", "near", "the bus stop?"], "order": [3, 1, 4, 0, 2]}
+    ]
+  },
+  "quiz": {
+    "title": "Check your English",
+    "instructions": "Choose one answer for each sentence.",
+    "items": [
+      {"prompt": "___ a park in my town.", "options": ["There are", "There is", "Are there"], "answer": 1, "why": "A park means one place. Use There is."},
+      {"prompt": "___ two shops near the school.", "options": ["There is", "Is there", "There are"], "answer": 2, "why": "Two shops is plural. Use There are."},
+      {"prompt": "___ a café near the library?", "options": ["Is there", "There is", "Are there"], "answer": 0, "why": "To ask about one place, start with Is there."},
+      {"prompt": "Are there two bus stops? Yes, ___.", "options": ["there is", "there are", "are there"], "answer": 1, "why": "Use Yes, there are to answer a question about two bus stops."},
+      {"prompt": "___ any shops near my house.", "options": ["There isn't", "There is", "There aren't"], "answer": 2, "why": "Use There aren't with plural nouns in a negative sentence."}
+    ]
+  },
+  "speak": {
+    "title": "Show me your town",
+    "instructions": "Tell a partner about your neighbourhood, or practise on your own.",
+    "checklist": [
+      "I named one place. · There is a café near my house.",
+      "I named two or more places. · There are two parks.",
+      "I asked a question. · Is there a library near your house?"
+    ]
+  }
 }
