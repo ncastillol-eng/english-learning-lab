@@ -25,5 +25,7 @@ jobs:
         run: |
           python3 scripts/check-project.py
           bash -n scripts/setup-labels.sh
+          node --check apps/english-learning-lab/app.js
+          python3 apps/english-learning-lab/build.py /tmp/English-Learning-Lab-A1.html
       - name: Check whitespace
         run: git diff --check HEAD^1 HEAD

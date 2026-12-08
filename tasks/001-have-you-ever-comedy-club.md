@@ -1,6 +1,6 @@
 # Have You Ever? — Comedy Club
 
-**Propuesta para revisión de Nathaly.** Primera aplicación premium de English Learning Lab para estudiantes hispanohablantes de nivel B1. Duración de 15 a 20 minutos. Modalidad en pareja en clase y práctica individual en casa. Interfaz y ejemplos en inglés.
+**Propuesta para una etapa posterior.** La primera unidad de la plataforma es [Around Town](002-around-town-a1.md). Esta propuesta queda disponible para estudiantes hispanohablantes de nivel B1. Duración de 15 a 20 minutos. Modalidad en pareja en clase y práctica individual en casa. Interfaz y ejemplos en inglés.
 
 ## Aprendizaje
 
