@@ -10,7 +10,7 @@ Follow every step in order. Communicate with Nathaly in plain Spanish; student-f
 ## 0. Gate
 
 - Fetch the Issue: `gh api repos/{owner}/{repo}/issues/<N>` and its comments (`.../issues/<N>/comments`).
-- Proceed **only** if it has the label `status: approved`. Otherwise, stop and tell Nathaly it is waiting for approval.
+- Start new work **only** if it has the label `status: approved`. To resume existing work or a requested revision, verify Nathaly's prior approval in the issue timeline, confirm it covers the current scope, and reuse the linked branch or PR. If approval is missing or revoked, report that it is waiting for review.
 
 ## 1. Read the specification
 
@@ -30,7 +30,7 @@ Follow every step in order. Communicate with Nathaly in plain Spanish; student-f
 ## 4. Branch
 
 - Update `main`, then create `task/<N>-<short-slug>` (unless the environment mandates a branch name).
-- Set the Issue to `status: in-progress`.
+- Replace the current status label with `status: in-progress`, keeping all type, priority and area labels. If resuming, use the existing branch.
 
 ## 5. Implement only the approved scope
 

@@ -97,8 +97,23 @@ Requieren un comentario explícito de Nathaly en el Issue o PR:
 - Cualquier gasto.
 - Añadir recopilación de datos de estudiantes.
 
-## 9. Configuración inicial del repositorio (una sola vez)
+## 9. Configuración y verificación de acceso
 
-1. Crear la rama `main` como rama principal (ver resumen de la entrega inicial).
-2. Crear las etiquetas: `bash scripts/setup-labels.sh` (requiere la herramienta `gh` con permisos sobre el repositorio).
-3. Opcional y recomendado: proteger `main` en *Settings → Branches* para exigir un PR aprobado antes de integrar.
+1. Verifica la rama principal y el SHA de la infraestructura de referencia antes de retomar una sesión interrumpida.
+2. Comprueba las etiquetas. Si faltan, `bash scripts/setup-labels.sh` crea o actualiza las 20 etiquetas con una sesión de `gh` que tenga permisos sobre este repositorio. El script usa `jq`.
+3. En GitHub, comprueba por separado el acceso de cada aplicación a este repositorio. Para Claude, distingue la lectura mediante el conector de chat de los permisos que usa Claude Code al subir una rama. El acceso informado para una cuenta no prueba qué credenciales usó una sesión concreta.
+4. Cuando Nathaly autorice el cambio, verifica el circuito con una rama y un PR de prueba. En caso de 403, conserva el SHA local y el texto del error sin credenciales. Comprueba el destino, la instalación de la aplicación y las reglas de ramas antes de reintentar.
+
+## 10. Entrega y revisión
+
+| Señal | Acción |
+|---|---|
+| Nathaly etiqueta una tarea con `status: approved` | Claude consulta el Issue y su contexto usando el número o URL. Registra el inicio, la rama y cualquier bloqueo en ese mismo Issue. |
+| Claude abre un PR enlazado | GitHub Actions ejecuta las comprobaciones del proyecto. Claude registra el SHA probado y enlaza el PR desde el Issue. |
+| El PR queda listo para revisión | ChatGPT revisa ese SHA contra el Issue, las comprobaciones de CI y la evidencia pedagógica. |
+| La revisión pide cambios | Claude continúa en la rama del PR, conserva el alcance aprobado y registra el nuevo SHA. |
+| Nathaly aprueba | Nathaly integra. La publicación requiere su autorización expresa. |
+
+GitHub mantiene el historial de las tareas. Un Issue aprobado asigna trabajo pero requiere abrir o invocar una sesión de Claude Code mientras no haya un disparador autenticado. Para reanudar una tarea en curso, verifica la aprobación previa de Nathaly en el mismo Issue, conserva la rama vinculada y comprueba que el alcance siga aprobado.
+
+Las comprobaciones deterministas de GitHub Actions usan permisos de lectura y carecen de claves de IA. Si Nathaly autoriza automatizar la invocación de Claude, revisar el método OAuth de Claude Code, los límites de suscripción, el control de quién puede dispararlo y el alcance de sus credenciales. La automatización de revisión conserva la aprobación humana final.
