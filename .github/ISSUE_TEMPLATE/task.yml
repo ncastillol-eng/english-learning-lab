@@ -1,0 +1,58 @@
+name: "Tarea de implementación"
+description: "Trabajo concreto que se entrega en un solo Pull Request."
+title: "[TASK] "
+labels: ["type: task", "status: needs-approval"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Claude Code empezará esta tarea solo cuando Nathaly añada la etiqueta `status: approved`.
+  - type: input
+    id: parent-spec
+    attributes:
+      label: Especificación relacionada
+      description: Número del Issue de especificación, si existe.
+      placeholder: "#"
+  - type: textarea
+    id: goal
+    attributes:
+      label: Objetivo
+      description: Qué debe quedar hecho al terminar.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      description: Lista concreta de lo que se debe implementar.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Criterios de aceptación
+      description: Lista verificable.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Recursos y contenido
+      description: Archivos en tasks/ o question-banks/, bocetos, textos, audios, referencias.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencias
+      description: Otros Issues que deben terminarse antes.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Fuera de alcance
+  - type: textarea
+    id: testing
+    attributes:
+      label: Cómo se verificará
+      description: Pruebas o revisiones esperadas (accesibilidad, dispositivos, navegadores, revisión pedagógica).

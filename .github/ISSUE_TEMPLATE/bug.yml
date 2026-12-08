@@ -1,0 +1,49 @@
+name: "Reporte de error"
+description: "Algo no funciona como se especificó."
+title: "[BUG] "
+labels: ["type: bug", "status: needs-approval"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Aplicación afectada
+      placeholder: "Ej.: apps/vocabulary-quiz"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Resultado obtenido
+      description: Incluye capturas de pantalla si es posible.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: "Ej.: iPhone 13, Safari"
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Gravedad
+      options:
+        - "Alta: impide usar el producto"
+        - "Media: afecta el aprendizaje o la experiencia"
+        - "Baja: detalle visual o menor"
+    validations:
+      required: true

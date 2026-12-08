@@ -1,0 +1,70 @@
+name: "Especificación de producto"
+description: "Producto o funcionalidad grande. Lo redacta ChatGPT y lo aprueba Nathaly."
+title: "[SPEC] "
+labels: ["type: spec", "status: needs-approval"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa esta plantilla para describir un producto o una funcionalidad grande.
+        Si el trabajo cabe en un solo Pull Request, usa la plantilla **Tarea de implementación**.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumen
+      description: Qué se quiere construir y por qué, en 2–4 frases.
+    validations:
+      required: true
+  - type: textarea
+    id: learning-objectives
+    attributes:
+      label: Objetivos de aprendizaje
+      description: Qué podrá hacer el estudiante al terminar. Objetivos medibles.
+    validations:
+      required: true
+  - type: input
+    id: cefr-level
+    attributes:
+      label: Nivel MCER (CEFR)
+      placeholder: "Ej.: A2"
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Público y contexto de uso
+      description: Edad, perfil, dispositivo principal, uso en clase o autónomo, variante del inglés (US/UK).
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Experiencia esperada
+      description: Flujo del estudiante, pantallas principales, tipo de actividades, tono visual. Puedes enlazar bocetos.
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: Contenido pedagógico
+      description: Dónde está el contenido (enlace a archivo en tasks/ o question-banks/). Claude Code no inventa contenido.
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Criterios de aceptación
+      description: Lista verificable. Cada punto debe poder comprobarse como cumplido o no cumplido.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Fuera de alcance
+      description: Lo que explícitamente NO se incluye.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tareas derivadas
+      description: Enlaces a los Issues de tipo tarea en que se divide (se puede completar después).
