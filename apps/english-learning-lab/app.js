@@ -364,6 +364,12 @@ function unitFromHash() {
 const stages = { learn, match, build, quiz, speak };
 steps.forEach((step) => step.addEventListener("click", () => open(step.dataset.stage)));
 document.querySelector("#start").addEventListener("click", () => open("learn"));
+document.querySelector(".skip").addEventListener("click", (event) => {
+  event.preventDefault();
+  const heading = activity.querySelector("h2");
+  heading.tabIndex = -1;
+  heading.focus();
+});
 document.querySelector("#reset").addEventListener("click", () => {
   if (!window.confirm("Reset your progress for " + lesson.title + "?")) return;
   state.completed.clear();
