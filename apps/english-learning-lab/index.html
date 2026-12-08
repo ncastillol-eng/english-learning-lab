@@ -16,14 +16,17 @@
     </div>
   </header>
   <main class="shell" id="home">
+    <nav class="path" aria-label="Learning path">
+      <ol id="units"></ol>
+    </nav>
     <section class="hero" aria-labelledby="title">
       <div class="intro">
-        <p class="level">A1 · Unit 01</p>
+        <p class="level" id="level">A1 · Unit 01</p>
         <h1 id="title">Around<br>town<span>.</span></h1>
-        <p>Talk about your neighbourhood with <strong>there is</strong> and <strong>there are</strong>.</p>
+        <p id="summary">Talk about your neighbourhood with <strong>there is</strong> and <strong>there are</strong>.</p>
         <button type="button" id="start" class="primary">Start the lesson</button>
       </div>
-      <div class="town" aria-hidden="true">
+      <div class="art town" data-art="town" aria-hidden="true">
         <div class="sun"></div>
         <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
         <div class="ground"></div>
@@ -31,6 +34,12 @@
         <div class="building cafe"><span>CAFÉ</span><div class="awning"></div><i></i><b></b></div>
         <div class="tree tree-one"><i></i></div><div class="tree tree-two"><i></i></div>
         <div class="road"></div>
+      </div>
+      <div class="art meet" data-art="meet" aria-hidden="true" hidden>
+        <div class="person person-one"><i></i><b></b></div>
+        <div class="person person-two"><i></i><b></b></div>
+        <p class="bubble bubble-one">Hi! I’m Maya.</p>
+        <p class="bubble bubble-two">Nice to meet you.</p>
       </div>
     </section>
     <section id="lesson" class="lesson" aria-label="Around Town lesson">

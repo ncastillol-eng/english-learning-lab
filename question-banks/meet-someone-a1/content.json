@@ -1,0 +1,62 @@
+{
+  "id": "meet-someone-a1",
+  "title": "Meet Someone",
+  "unit": "02",
+  "level": "A1",
+  "art": "meet",
+  "summary": "Introduce yourself and ask **What’s your name?** and **Where are you from?**",
+  "learn": {
+    "title": "Nice to meet you!",
+    "instructions": "Read the conversation. Maya and Alex meet for the first time.",
+    "dialogue": [
+      {"speaker": "Maya", "line": "Hi! I’m Maya. What’s your name?"},
+      {"speaker": "Alex", "line": "I’m Alex. Nice to meet you."},
+      {"speaker": "Maya", "line": "Nice to meet you, too. Where are you from?"},
+      {"speaker": "Alex", "line": "I’m from Cali. See you later!"}
+    ],
+    "action": "Practise the phrases"
+  },
+  "match": {
+    "title": "Match the phrases",
+    "instructions": "Choose what each phrase does.",
+    "placeholder": "Choose a use",
+    "success": "All six matches are correct.",
+    "retry": "Read this phrase again and try another use.",
+    "items": [
+      {"prompt": "Hi!", "answer": "Say hello"},
+      {"prompt": "I’m Maya.", "answer": "Say your name"},
+      {"prompt": "What’s your name?", "answer": "Ask for a name"},
+      {"prompt": "Where are you from?", "answer": "Ask where someone is from"},
+      {"prompt": "I’m from Cali.", "answer": "Say where you are from"},
+      {"prompt": "See you later!", "answer": "Say goodbye"}
+    ]
+  },
+  "build": {
+    "retry": "Try again. Read the hint. Put the tile with a full stop or question mark at the end.",
+    "items": [
+      {"hint": "Say your name.", "tokens": ["My", "name", "is", "Maya."], "order": [2, 0, 3, 1]},
+      {"hint": "Ask for a name.", "tokens": ["What’s", "your", "name?"], "order": [2, 0, 1]},
+      {"hint": "Ask where someone is from.", "tokens": ["Where", "are", "you", "from?"], "order": [3, 1, 0, 2]}
+    ]
+  },
+  "quiz": {
+    "title": "Check your English",
+    "instructions": "Choose the best answer for each item.",
+    "items": [
+      {"prompt": "A: ___ I’m Maya.", "options": ["See you later!", "Hi!", "Nice to meet you, too."], "answer": 1, "why": "Hi! says hello at the start. See you later! is for the end of a conversation."},
+      {"prompt": "You want to say your name. Choose the sentence.", "options": ["My name is Alex.", "I’m from Cali.", "Nice to meet you."], "answer": 0, "why": "Use My name is and your name. I’m from Cali. says where you are from."},
+      {"prompt": "A: ___ B: I’m Alex.", "options": ["Where are you from?", "What’s your name?", "Nice to meet you."], "answer": 1, "why": "I’m Alex. tells a name, so the question is What’s your name?"},
+      {"prompt": "A: ___ B: I’m from Cali.", "options": ["What’s your name?", "Nice to meet you, too.", "Where are you from?"], "answer": 2, "why": "I’m from Cali. tells a place, so the question is Where are you from?"},
+      {"prompt": "At the end of the conversation, A says: ___", "options": ["Hi!", "See you later!", "Where are you from?"], "answer": 1, "why": "See you later! says goodbye at the end. Hi! is for the start."}
+    ]
+  },
+  "speak": {
+    "title": "Meet a partner",
+    "instructions": "Take four turns with a partner, or say both parts out loud. Say hello and give your name and city. Ask both questions, then say goodbye. You can make up a name and city.",
+    "checklist": [
+      "I said hello and gave my name. · Hi! I’m Maya.",
+      "I asked both questions. · What’s your name? · Where are you from?",
+      "I gave my city and said goodbye. · I’m from Cali. See you later!"
+    ]
+  }
+}

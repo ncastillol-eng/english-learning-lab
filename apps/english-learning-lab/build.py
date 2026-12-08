@@ -5,11 +5,46 @@ import json
 from pathlib import Path
 
 APP = Path(__file__).resolve().parent
-BANK = APP.parents[1] / "question-banks/around-town-a1/content.json"
+BANKS = APP.parents[1] / "question-banks"
+# Units appear in the learning path in this order; the first one opens by default.
+UNITS = ("around-town-a1", "meet-someone-a1")
+
+
+def validate(unit):
+    """Return a list of problems that would break a unit in the browser."""
+    name = unit.get("id", "?")
+    problems = []
+    for section in ("learn", "match", "build", "quiz", "speak"):
+        if section not in unit:
+            problems.append(f"{name}: missing section {section!r}")
+    if problems:
+        return problems
+    answers = [item["answer"] for item in unit["match"]["items"]]
+    if len(set(answers)) != len(answers):
+        problems.append(f"{name}: match answers must be unique")
+    for number, item in enumerate(unit["build"]["items"], 1):
+        if sorted(item["order"]) != list(range(len(item["tokens"]))):
+            problems.append(f"{name}: build item {number} order must list every tile once")
+        elif item["order"] == list(range(len(item["tokens"]))):
+            problems.append(f"{name}: build item {number} starts already solved")
+    for number, item in enumerate(unit["quiz"]["items"], 1):
+        if not 0 <= item["answer"] < len(item["options"]):
+            problems.append(f"{name}: quiz item {number} answer is out of range")
+        if not item.get("why", "").strip():
+            problems.append(f"{name}: quiz item {number} needs an explanation")
+    return problems
+
+
+def load_units():
+    units = [json.loads((BANKS / slug / "content.json").read_text(encoding="utf-8")) for slug in UNITS]
+    problems = [problem for unit in units for problem in validate(unit)]
+    if problems:
+        raise SystemExit("\n".join(problems))
+    return units
 
 
 def build(output):
-    data = json.loads(BANK.read_text(encoding="utf-8"))
+    data = {"units": load_units()}
     html = (APP / "index.html").read_text(encoding="utf-8")
     replacements = {
         "/* APP_CSS */": (APP / "style.css").read_text(encoding="utf-8"),
