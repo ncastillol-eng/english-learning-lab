@@ -2,7 +2,7 @@
 
 Productos educativos digitales para la enseñanza del inglés como segunda lengua (ESL), con calidad premium en pedagogía, diseño, accesibilidad y rendimiento.
 
-> **Estado actual:** infraestructura inicial. Todavía no hay aplicaciones desarrolladas.
+> **Estado actual:** primera unidad interactiva orientada a A1. [Around Town](apps/english-learning-lab/README.md) practica *there is / there are* con vocabulario, frases, autocorrección y conversación.
 
 ## Equipo y roles
 

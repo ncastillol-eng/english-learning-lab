@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>English Learning Lab · Around Town</title>
+  <style>/* APP_CSS */</style>
+</head>
+<body>
+  <a class="skip" href="#lesson">Skip to lesson</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#home"><span aria-hidden="true">EL</span> English Learning Lab</a>
+      <p class="progress" id="progress">0 of 4 activities complete</p>
+    </div>
+  </header>
+  <main class="shell" id="home">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="level">A1 · Unit 01</p>
+        <h1 id="title">Around<br>town<span>.</span></h1>
+        <p>Talk about your neighbourhood with <strong>there is</strong> and <strong>there are</strong>.</p>
+        <button type="button" id="start" class="primary">Start the lesson</button>
+      </div>
+      <div class="town" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="ground"></div>
+        <div class="building library"><div class="roof"></div><span>LIBRARY</span><i></i><i></i><b></b></div>
+        <div class="building cafe"><span>CAFÉ</span><div class="awning"></div><i></i><b></b></div>
+        <div class="tree tree-one"><i></i></div><div class="tree tree-two"><i></i></div>
+        <div class="road"></div>
+      </div>
+    </section>
+    <section id="lesson" class="lesson" aria-label="Around Town lesson">
+      <nav aria-label="Lesson activities">
+        <ol class="steps" id="steps">
+          <li><button type="button" data-stage="learn"><span>01</span> Learn</button></li>
+          <li><button type="button" data-stage="match"><span>02</span> Match</button></li>
+          <li><button type="button" data-stage="build"><span>03</span> Build</button></li>
+          <li><button type="button" data-stage="quiz"><span>04</span> Check</button></li>
+          <li><button type="button" data-stage="speak"><span>05</span> Speak</button></li>
+        </ol>
+      </nav>
+      <div class="panel">
+        <div id="activity"></div>
+        <p id="feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <footer>
+      <span>English Learning Lab</span>
+      <button type="button" id="reset">Reset lesson progress</button>
+    </footer>
+  </main>
+  <script type="application/json" id="lesson-content">APP_CONTENT</script>
+  <script>/* APP_JS */</script>
+</body>
+</html>
